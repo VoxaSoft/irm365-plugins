@@ -1,7 +1,7 @@
 {
   "name": "irm365",
   "displayName": "IRM365",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Read your IRM365 real-estate CRM from Claude: leads, follow-ups, opportunities, activities and your team, scoped to exactly what you can see in IRM365. Read-only. Includes skills for a daily briefing, a pipeline review and a team follow-up check.",
   "author": {
     "name": "VoxaSoft",
