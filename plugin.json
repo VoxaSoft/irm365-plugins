@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "irm365",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Read your IRM365 real-estate CRM from ChatGPT: leads, follow-ups, opportunities, activities and your team, scoped to exactly what you can see in IRM365. Read-only.",
   "author": {
     "name": "VoxaSoft",
